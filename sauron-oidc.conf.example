@@ -1,0 +1,16 @@
+{
+    secrets => ['sauron-oidc-change-this-in-production'],
+
+    hypnotoad => {
+        listen => ['http://0.0.0.0:3000'],
+        workers => 2,
+    },
+
+    oidc => {
+        discover_url  => 'OIDC server URL',
+        client_id     => 'client_id',
+        client_secret  => 'client_secret',
+        redirect_uri  => 'http://localhost:3000/auth/callback',
+        scope          => 'openid email profile',
+    },
+};
